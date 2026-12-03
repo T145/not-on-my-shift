@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/T145/not-on-my-shift/
 ! License: https://orca.pet/#license
 ! Expires: 24h
-! Last update: 2026-11-27T20:43:40Z
+! Last update: 2026-12-03T14:29:45Z
 
 ! === PHISING ===
 ! These filters block pages that are not yet blocked by Google Safe Search
@@ -217,19 +217,20 @@
 ||clone.app.home-cost.com^
 ||comptoncymru.com^
 ||defencelover.in^
+||dexil.ru^
 ||eurosystemsrl.eu^
 ||fraternitykerala.org^
 ||galaxyfunbowl.gr^
 ||guzelbil.com^
 ||hongqiqujiu.com^
 ||imrt.ac.in^
+||kmtks.org.tw^
 ||loanglide.com^
 ||machupicchutraveling.com^
 ||magicboximportados.com.br^
 ||mistc.es^
 ||mouwz.nl^
 ||mucc.com.au^
-||nbkangxi.com^
 ||nectartrust.org.uk^
 ||nextgearup.com^
 ||nguen.net^
@@ -381,19 +382,14 @@
 ! because the pages are hacked or what, but I really want these gone.
 
 !  - https://bestprizesday2.life/?u=tqck80z&o=zdqr96x&t=DESKuniqANDsearch
-||4matchcitydate3.biz^
-||aktifbonus-girisleri.com^
 ||americanexpress-bonus5508.ink^
 ||americanexpress-bonus5509.ink^
 ||americanexpress-bonus5523.ink^
 ||americanexpress-bonus5524.ink^
-||americanexpress-bonus5538.ink^
 ||americanexpress-bonus5552.ink^
 ||americanexpress-bonus6601.ink^
 ||americanexpress-bonus6623.ink^
 ||americanexpress-bonus6630.ink^
-||americanexpress-bonus6639.ink^
-||americanexpress-bonus6647.ink^
 ||americanexpress-bonus6649.ink^
 ||americanexpress-bonusnutzen9912.ink^
 ||americanexpress-bonusnutzen9915.ink^
@@ -406,25 +402,14 @@
 ||americanexpress-bonusnutzen9950.ink^
 ||bestlinkdate9.biz^
 ||betting-bonuses-mongolia.com^
-||bonus-casino097.buzz^
-||bonus-casino161.buzz^
-||bonus-casino300.buzz^
-||bonus-casino640.buzz^
-||bonus-casino693.buzz^
-||bonus-casino821.buzz^
-||bonus-casino832.buzz^
-||bonus-casino938.buzz^
 ||bonus138link.cloud^
 ||bonus138on6.xyz^
 ||bonusblas10.site^
 ||bonuses-uk.com^
-||bonusgiris4.icu^
-||bonuslugiriis2025.com^
 ||bonusnewmember50.com^
 ||bonusnewmember50.org^
 ||candidates-thetalentedge.net^
 ||candidates-thetalentedgehq.com^
-||candidates-thetalentedgeteam.com^
 ||casinobonus1.se^
 ||casinolevant-bonus2026.icu^
 ||clubdatingxconn6ect.biz^
@@ -439,12 +424,14 @@
 ||date-free.org^
 ||date-jason.com^
 ||date007.xyz^
+||date2keep.com^
 ||date4free.cheap^
 ||date4free.lgbt^
+||dateing99.com^
 ||datenschutz-check.ch^
-||datenzentrale24.ch^
 ||dateonelove9.biz^
 ||dating-anastasiao.ru^
+||dating-anastasiao.store^
 ||dating18.click^
 ||dating4free.co^
 ||datingcity3.biz^
@@ -454,24 +441,23 @@
 ||datingp5ro.biz^
 ||datingzonegoflirt2.biz^
 ||deneme-bonusu-tr.site^
+||denemebonusucv-zeus.cfd^
 ||denemebonususiteleri2025.org^
-||gesundheitsdaten360.com^
+||denemebonusux-zeus.cfd^
 ||getdatecity9.biz^
 ||godateworld4.biz^
 ||godatingp3ro.biz^
 ||hakodate-bpss.net^
 ||hakodate-juku.com^
 ||hakodate-printing.com^
+||hakodate-wq.com^
+||hakodate0104.net^
 ||holiganbet-bonus-site.icu^
 ||holiganbet-bonus12agustos.icu^
-||id-validate-service-d12.cyou^
-||id-validate-service-d24.cyou^
-||id-validate-service-d9.cyou^
 ||kazino-bonus-za-depozit.info^
 ||mandate-targetstorageltd.com^
 ||mydatehub6.biz^
 ||myzonedatingworld1.biz^
-||no-deposit-bonus-casino-nz.online^
 ||partnersearchcitydate8.biz^
 ||playdate-now.com^
 ||prize-link.work^
@@ -487,12 +473,10 @@
 ||start-your-lucky-bonus-jililbdt111.shop^
 ||topdate7.biz^
 ||topdatecity4.biz^
-||topdateclub1.biz^
-||topdating6.biz^
 ||xn--bonusvrlden-q8a.se^
 ||xn--datenintegritt-iib.com^
+||xn--insttningsfribonus-ntb.se^
 ||xn--sugardatingrdgivning-7zb.se^
-||yepcasinobonus5.com^
 ||zonedate8goflirt.biz^
 
 ! 2021-02-17 An advertising company that tricks users into allowing notifications "for confirming they are not robots".
