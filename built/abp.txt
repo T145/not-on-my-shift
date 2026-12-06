@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/T145/not-on-my-shift/
 ! License: https://orca.pet/#license
 ! Expires: 24h
-! Last update: 2026-12-05T19:56:14Z
+! Last update: 2026-12-06T19:56:35Z
 
 ! === PHISING ===
 ! These filters block pages that are not yet blocked by Google Safe Search
@@ -387,6 +387,7 @@
 ||americanexpress-bonus5524.ink^
 ||americanexpress-bonus5538.ink^
 ||americanexpress-bonus5552.ink^
+||americanexpress-bonus6601.ink^
 ||americanexpress-bonus6623.ink^
 ||americanexpress-bonus6630.ink^
 ||americanexpress-bonus6639.ink^
@@ -395,7 +396,6 @@
 ||americanexpress-bonusnutzen9912.ink^
 ||americanexpress-bonusnutzen9915.ink^
 ||americanexpress-bonusnutzen9923.ink^
-||americanexpress-bonusnutzen9929.ink^
 ||americanexpress-bonusnutzen9933.ink^
 ||americanexpress-bonusnutzen9936.ink^
 ||americanexpress-bonusnutzen9937.ink^
@@ -407,6 +407,7 @@
 ||bonus138on6.xyz^
 ||bonusblas10.site^
 ||bonuses-uk.com^
+||bonusnewmember50.com^
 ||bonusnewmember50.org^
 ||bonuswinrate777.click^
 ||candidates-thetalentedge.net^
@@ -428,7 +429,6 @@
 ||date007.xyz^
 ||date2keep.com^
 ||date4free.cheap^
-||date4free.lgbt^
 ||dateing99.com^
 ||dateiomat1ch.biz^
 ||datemeetup4.biz^
@@ -444,15 +444,14 @@
 ||datingclub3.biz^
 ||datingiopartnersearch5.biz^
 ||datingmat3ch.biz^
+||datingp5ro.biz^
 ||datingzonegoflirt2.biz^
-||deneme-bonusu-tr.site^
 ||denemebonusucv-zeus.cfd^
 ||denemebonususiteleri2025.org^
 ||denemebonusux-zeus.cfd^
 ||gesundheitsdaten360.com^
 ||getdatecity9.biz^
 ||godateworld4.biz^
-||godatingp3ro.biz^
 ||hakodate-bpss.net^
 ||hakodate-juku.com^
 ||hakodate-printing.com^
