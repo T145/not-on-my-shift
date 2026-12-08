@@ -3,7 +3,7 @@
 # Homepage: https://github.com/T145/not-on-my-shift/
 # License: https://orca.pet/#license
 # Expires: 24h
-# Last update: 2026-12-08T01:15:01Z
+# Last update: 2026-12-08T23:06:42Z
 
 # === PHISING ===
 # These filters block pages that are not yet blocked by Google Safe Search
@@ -373,7 +373,6 @@ centent.steamplay.me
 
 #  - https://bestprizesday2.life/?u=tqck80z&o=zdqr96x&t=DESKuniqANDsearch
 americanexpress-bonus5508.ink
-americanexpress-bonus5509.ink
 americanexpress-bonus5523.ink
 americanexpress-bonus5524.ink
 americanexpress-bonus5538.ink
@@ -403,6 +402,8 @@ bonusnewmember50.com
 bonusnewmember50.org
 bonuswinrate777.click
 candidates-thetalentedge.net
+candidates-thetalentedgehq.com
+candidates-thetalentedgeteam.com
 casinobonus1.se
 casinolevant-bonus2026.icu
 clubdatingxconn6ect.biz
@@ -413,6 +414,7 @@ cuidate-skin.com
 date-app.net
 date-free.date
 date-free.gay
+date-free.lgbt
 date-free.org
 date-jason.com
 date007.xyz
@@ -430,7 +432,6 @@ dating-anastasiao.ru
 dating-anastasiao.store
 dating18.click
 dating4free.co
-datingcity3.biz
 datingclub3.biz
 datingiopartnersearch5.biz
 datingmat3ch.biz
@@ -440,15 +441,18 @@ deneme-bonusu-tr.site
 denemebonusucv-zeus.cfd
 denemebonususiteleri2025.org
 denemebonusux-zeus.cfd
+fasejdaapdates-extrmet.com
+gesundheitsdaten360.com
 getdatecity9.biz
 godateworld4.biz
+godatingp3ro.biz
 hakodate-bpss.net
 hakodate-juku.com
 hakodate-printing.com
 hakodate-wq.com
 hakodate0104.net
-holiganbet-bonus-site.icu
 holiganbet-bonus12agustos.icu
+kazino-bonus-za-depozit.info
 mandate-targetstorageltd.com
 mydatehub6.biz
 myzonedatingworld1.biz
@@ -470,6 +474,8 @@ topdate7.biz
 topdatecity4.biz
 topdateclub1.biz
 topdating6.biz
+xn--bonusvrlden-q8a.se
+xn--datenintegritt-iib.com
 xn--insttningsfribonus-ntb.se
 xn--sugardatingrdgivning-7zb.se
 zonedate8goflirt.biz

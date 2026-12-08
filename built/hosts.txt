@@ -3,7 +3,7 @@
 # Homepage: https://github.com/T145/not-on-my-shift/
 # License: https://orca.pet/#license
 # Expires: 24h
-# Last update: 2026-12-08T01:15:01Z
+# Last update: 2026-12-08T23:06:42Z
 
 # === PHISING ===
 # These filters block pages that are not yet blocked by Google Safe Search
@@ -582,8 +582,6 @@
 #  - https://bestprizesday2.life/?u=tqck80z&o=zdqr96x&t=DESKuniqANDsearch
 0.0.0.0 americanexpress-bonus5508.ink
 0.0.0.0 www.americanexpress-bonus5508.ink
-0.0.0.0 americanexpress-bonus5509.ink
-0.0.0.0 www.americanexpress-bonus5509.ink
 0.0.0.0 americanexpress-bonus5523.ink
 0.0.0.0 www.americanexpress-bonus5523.ink
 0.0.0.0 americanexpress-bonus5524.ink
@@ -642,6 +640,10 @@
 0.0.0.0 www.bonuswinrate777.click
 0.0.0.0 candidates-thetalentedge.net
 0.0.0.0 www.candidates-thetalentedge.net
+0.0.0.0 candidates-thetalentedgehq.com
+0.0.0.0 www.candidates-thetalentedgehq.com
+0.0.0.0 candidates-thetalentedgeteam.com
+0.0.0.0 www.candidates-thetalentedgeteam.com
 0.0.0.0 casinobonus1.se
 0.0.0.0 www.casinobonus1.se
 0.0.0.0 casinolevant-bonus2026.icu
@@ -662,6 +664,8 @@
 0.0.0.0 www.date-free.date
 0.0.0.0 date-free.gay
 0.0.0.0 www.date-free.gay
+0.0.0.0 date-free.lgbt
+0.0.0.0 www.date-free.lgbt
 0.0.0.0 date-free.org
 0.0.0.0 www.date-free.org
 0.0.0.0 date-jason.com
@@ -696,8 +700,6 @@
 0.0.0.0 www.dating18.click
 0.0.0.0 dating4free.co
 0.0.0.0 www.dating4free.co
-0.0.0.0 datingcity3.biz
-0.0.0.0 www.datingcity3.biz
 0.0.0.0 datingclub3.biz
 0.0.0.0 www.datingclub3.biz
 0.0.0.0 datingiopartnersearch5.biz
@@ -716,10 +718,16 @@
 0.0.0.0 www.denemebonususiteleri2025.org
 0.0.0.0 denemebonusux-zeus.cfd
 0.0.0.0 www.denemebonusux-zeus.cfd
+0.0.0.0 fasejdaapdates-extrmet.com
+0.0.0.0 www.fasejdaapdates-extrmet.com
+0.0.0.0 gesundheitsdaten360.com
+0.0.0.0 www.gesundheitsdaten360.com
 0.0.0.0 getdatecity9.biz
 0.0.0.0 www.getdatecity9.biz
 0.0.0.0 godateworld4.biz
 0.0.0.0 www.godateworld4.biz
+0.0.0.0 godatingp3ro.biz
+0.0.0.0 www.godatingp3ro.biz
 0.0.0.0 hakodate-bpss.net
 0.0.0.0 www.hakodate-bpss.net
 0.0.0.0 hakodate-juku.com
@@ -730,10 +738,10 @@
 0.0.0.0 www.hakodate-wq.com
 0.0.0.0 hakodate0104.net
 0.0.0.0 www.hakodate0104.net
-0.0.0.0 holiganbet-bonus-site.icu
-0.0.0.0 www.holiganbet-bonus-site.icu
 0.0.0.0 holiganbet-bonus12agustos.icu
 0.0.0.0 www.holiganbet-bonus12agustos.icu
+0.0.0.0 kazino-bonus-za-depozit.info
+0.0.0.0 www.kazino-bonus-za-depozit.info
 0.0.0.0 mandate-targetstorageltd.com
 0.0.0.0 www.mandate-targetstorageltd.com
 0.0.0.0 mydatehub6.biz
@@ -776,6 +784,10 @@
 0.0.0.0 www.topdateclub1.biz
 0.0.0.0 topdating6.biz
 0.0.0.0 www.topdating6.biz
+0.0.0.0 xn--bonusvrlden-q8a.se
+0.0.0.0 www.xn--bonusvrlden-q8a.se
+0.0.0.0 xn--datenintegritt-iib.com
+0.0.0.0 www.xn--datenintegritt-iib.com
 0.0.0.0 xn--insttningsfribonus-ntb.se
 0.0.0.0 www.xn--insttningsfribonus-ntb.se
 0.0.0.0 xn--sugardatingrdgivning-7zb.se
