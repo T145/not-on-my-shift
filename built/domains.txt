@@ -3,7 +3,7 @@
 # Homepage: https://github.com/T145/not-on-my-shift/
 # License: https://orca.pet/#license
 # Expires: 24h
-# Last update: 2026-12-08T23:06:42Z
+# Last update: 2026-12-10T02:17:16Z
 
 # === PHISING ===
 # These filters block pages that are not yet blocked by Google Safe Search
@@ -206,8 +206,8 @@ ailnoir.com
 castllypay.com
 clickedgesolutions.com
 clone.app.home-cost.com
-comptoncymru.com
 defencelover.in
+dexil.ru
 eurosystemsrl.eu
 fraternitykerala.org
 galaxyfunbowl.gr
@@ -232,6 +232,7 @@ thozhilvarthalatest.com
 trashstation.com
 twospoonsfleet.co.uk
 ultimatepreneur.com
+vladimirherzog.org
 
 # === SCAMS ===
 # These filters block pages which are known to scam people for money or gift cards
@@ -394,6 +395,7 @@ americanexpress-bonusnutzen9943.ink
 americanexpress-bonusnutzen9950.ink
 bestlinkdate9.biz
 betting-bonuses-mongolia.com
+bonus-cih.click
 bonus138link.cloud
 bonus138on6.xyz
 bonusblas10.site
@@ -432,6 +434,7 @@ dating-anastasiao.ru
 dating-anastasiao.store
 dating18.click
 dating4free.co
+datingcity3.biz
 datingclub3.biz
 datingiopartnersearch5.biz
 datingmat3ch.biz
@@ -451,7 +454,9 @@ hakodate-juku.com
 hakodate-printing.com
 hakodate-wq.com
 hakodate0104.net
+holiganbet-bonus-site.icu
 holiganbet-bonus12agustos.icu
+ivfduedate-calculator.com
 kazino-bonus-za-depozit.info
 mandate-targetstorageltd.com
 mydatehub6.biz
