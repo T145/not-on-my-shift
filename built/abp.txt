@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/T145/not-on-my-shift/
 ! License: https://orca.pet/#license
 ! Expires: 24h
-! Last update: 2026-12-10T02:17:16Z
+! Last update: 2026-12-11T05:16:49Z
 
 ! === PHISING ===
 ! These filters block pages that are not yet blocked by Google Safe Search
@@ -215,8 +215,8 @@
 ||castllypay.com^
 ||clickedgesolutions.com^
 ||clone.app.home-cost.com^
+||comptoncymru.com^
 ||defencelover.in^
-||dexil.ru^
 ||eurosystemsrl.eu^
 ||fraternitykerala.org^
 ||galaxyfunbowl.gr^
@@ -411,6 +411,7 @@
 ||bonuses-uk.com^
 ||bonusnewmember50.com^
 ||bonusnewmember50.org^
+||bonuspointsystem4.ru^
 ||bonuswinrate777.click^
 ||candidates-thetalentedge.net^
 ||candidates-thetalentedgehq.com^
@@ -422,7 +423,6 @@
 ||commerzbankbonusprogramms82.ink^
 ||commerzbankbonusprogramms88.ink^
 ||cuidate-skin.com^
-||date-app.net^
 ||date-free.date^
 ||date-free.gay^
 ||date-free.lgbt^
@@ -475,7 +475,6 @@
 ||playdate-now.com^
 ||prize-link.work^
 ||prodating4.biz^
-||proflirtlandiodate6.biz^
 ||pronowdating7.biz^
 ||quickdate5.biz^
 ||quickdatinghu9b.biz^
