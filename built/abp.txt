@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/T145/not-on-my-shift/
 ! License: https://orca.pet/#license
 ! Expires: 24h
-! Last update: 2026-12-12T05:07:39Z
+! Last update: 2026-12-13T03:52:52Z
 
 ! === PHISING ===
 ! These filters block pages that are not yet blocked by Google Safe Search
@@ -217,7 +217,6 @@
 ||clone.app.home-cost.com^
 ||comptoncymru.com^
 ||defencelover.in^
-||dexil.ru^
 ||eurosystemsrl.eu^
 ||fraternitykerala.org^
 ||galaxyfunbowl.gr^
@@ -236,11 +235,11 @@
 ||nguen.net^
 ||redlog.cl^
 ||robbreport.com.my^
+||share-bnb.com^
 ||synoviz.com^
 ||tacloban.gov.ph^
 ||thozhilvarthalatest.com^
 ||trashstation.com^
-||twospoonsfleet.co.uk^
 ||ultimatepreneur.com^
 ||vladimirherzog.org^
 
@@ -383,7 +382,6 @@
 ! because the pages are hacked or what, but I really want these gone.
 
 !  - https://bestprizesday2.life/?u=tqck80z&o=zdqr96x&t=DESKuniqANDsearch
-||americanexpress-bonus5508.ink^
 ||americanexpress-bonus5523.ink^
 ||americanexpress-bonus5524.ink^
 ||americanexpress-bonus5538.ink^
@@ -406,7 +404,6 @@
 ||bestlinkdate9.biz^
 ||betting-bonuses-mongolia.com^
 ||bonus-cih.click^
-||bonus138link.cloud^
 ||bonus138on6.xyz^
 ||bonusblas10.site^
 ||bonuses-uk.com^
@@ -418,12 +415,11 @@
 ||candidates-thetalentedgehq.com^
 ||candidates-thetalentedgeteam.com^
 ||casinobonus1.se^
-||casinolevant-bonus2026.icu^
 ||clubdatingxconn6ect.biz^
-||commerzbankbonusprogramms64.ink^
 ||commerzbankbonusprogramms82.ink^
 ||commerzbankbonusprogramms88.ink^
 ||cuidate-skin.com^
+||date-app.net^
 ||date-free.date^
 ||date-free.gay^
 ||date-free.lgbt^
@@ -432,7 +428,6 @@
 ||date007.xyz^
 ||date2keep.com^
 ||date4free.cheap^
-||date4free.lgbt^
 ||dateing99.com^
 ||dateiomat1ch.biz^
 ||datemeetup4.biz^
@@ -444,6 +439,7 @@
 ||dating-anastasiao.store^
 ||dating18.click^
 ||dating4free.co^
+||dating4us.site^
 ||datingcity3.biz^
 ||datingclub3.biz^
 ||datingiopartnersearch5.biz^
@@ -476,7 +472,6 @@
 ||playdate-now.com^
 ||prize-link.work^
 ||prodating4.biz^
-||proflirtlandiodate6.biz^
 ||pronowdating7.biz^
 ||quickdate5.biz^
 ||quickdatinghu9b.biz^
@@ -484,7 +479,6 @@
 ||seniordating-uk.xyz^
 ||smart4datingworld5.biz^
 ||smartdating03.biz^
-||smartdating18.biz^
 ||topdate7.biz^
 ||topdatecity4.biz^
 ||topdateclub1.biz^
