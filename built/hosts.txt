@@ -3,7 +3,7 @@
 # Homepage: https://github.com/T145/not-on-my-shift/
 # License: https://orca.pet/#license
 # Expires: 24h
-# Last update: 2026-12-13T03:52:52Z
+# Last update: 2026-12-14T03:12:31Z
 
 # === PHISING ===
 # These filters block pages that are not yet blocked by Google Safe Search
@@ -289,8 +289,6 @@
 0.0.0.0 clickedgesolutions.com
 0.0.0.0 www.clickedgesolutions.com
 0.0.0.0 clone.app.home-cost.com
-0.0.0.0 comptoncymru.com
-0.0.0.0 www.comptoncymru.com
 0.0.0.0 defencelover.in
 0.0.0.0 www.defencelover.in
 0.0.0.0 eurosystemsrl.eu
@@ -329,8 +327,6 @@
 0.0.0.0 www.redlog.cl
 0.0.0.0 robbreport.com.my
 0.0.0.0 www.robbreport.com.my
-0.0.0.0 share-bnb.com
-0.0.0.0 www.share-bnb.com
 0.0.0.0 synoviz.com
 0.0.0.0 www.synoviz.com
 0.0.0.0 tacloban.gov.ph
@@ -339,6 +335,8 @@
 0.0.0.0 www.thozhilvarthalatest.com
 0.0.0.0 trashstation.com
 0.0.0.0 www.trashstation.com
+0.0.0.0 twospoonsfleet.co.uk
+0.0.0.0 www.twospoonsfleet.co.uk
 0.0.0.0 ultimatepreneur.com
 0.0.0.0 www.ultimatepreneur.com
 0.0.0.0 vladimirherzog.org
@@ -582,6 +580,8 @@
 # because the pages are hacked or what, but I really want these gone.
 
 #  - https://bestprizesday2.life/?u=tqck80z&o=zdqr96x&t=DESKuniqANDsearch
+0.0.0.0 americanexpress-bonus5508.ink
+0.0.0.0 www.americanexpress-bonus5508.ink
 0.0.0.0 americanexpress-bonus5523.ink
 0.0.0.0 www.americanexpress-bonus5523.ink
 0.0.0.0 americanexpress-bonus5524.ink
@@ -602,8 +602,6 @@
 0.0.0.0 www.americanexpress-bonus6647.ink
 0.0.0.0 americanexpress-bonus6649.ink
 0.0.0.0 www.americanexpress-bonus6649.ink
-0.0.0.0 americanexpress-bonusnutzen9912.ink
-0.0.0.0 www.americanexpress-bonusnutzen9912.ink
 0.0.0.0 americanexpress-bonusnutzen9915.ink
 0.0.0.0 www.americanexpress-bonusnutzen9915.ink
 0.0.0.0 americanexpress-bonusnutzen9923.ink
@@ -618,14 +616,14 @@
 0.0.0.0 www.americanexpress-bonusnutzen9937.ink
 0.0.0.0 americanexpress-bonusnutzen9943.ink
 0.0.0.0 www.americanexpress-bonusnutzen9943.ink
-0.0.0.0 americanexpress-bonusnutzen9950.ink
-0.0.0.0 www.americanexpress-bonusnutzen9950.ink
 0.0.0.0 bestlinkdate9.biz
 0.0.0.0 www.bestlinkdate9.biz
 0.0.0.0 betting-bonuses-mongolia.com
 0.0.0.0 www.betting-bonuses-mongolia.com
 0.0.0.0 bonus-cih.click
 0.0.0.0 www.bonus-cih.click
+0.0.0.0 bonus138link.cloud
+0.0.0.0 www.bonus138link.cloud
 0.0.0.0 bonus138on6.xyz
 0.0.0.0 www.bonus138on6.xyz
 0.0.0.0 bonusblas10.site
@@ -648,8 +646,12 @@
 0.0.0.0 www.candidates-thetalentedgeteam.com
 0.0.0.0 casinobonus1.se
 0.0.0.0 www.casinobonus1.se
+0.0.0.0 casinolevant-bonus2026.icu
+0.0.0.0 www.casinolevant-bonus2026.icu
 0.0.0.0 clubdatingxconn6ect.biz
 0.0.0.0 www.clubdatingxconn6ect.biz
+0.0.0.0 commerzbankbonusprogramms64.ink
+0.0.0.0 www.commerzbankbonusprogramms64.ink
 0.0.0.0 commerzbankbonusprogramms82.ink
 0.0.0.0 www.commerzbankbonusprogramms82.ink
 0.0.0.0 commerzbankbonusprogramms88.ink
@@ -696,8 +698,6 @@
 0.0.0.0 www.dating18.click
 0.0.0.0 dating4free.co
 0.0.0.0 www.dating4free.co
-0.0.0.0 dating4us.site
-0.0.0.0 www.dating4us.site
 0.0.0.0 datingcity3.biz
 0.0.0.0 www.datingcity3.biz
 0.0.0.0 datingclub3.biz
@@ -762,6 +762,8 @@
 0.0.0.0 www.prize-link.work
 0.0.0.0 prodating4.biz
 0.0.0.0 www.prodating4.biz
+0.0.0.0 proflirtlandiodate6.biz
+0.0.0.0 www.proflirtlandiodate6.biz
 0.0.0.0 pronowdating7.biz
 0.0.0.0 www.pronowdating7.biz
 0.0.0.0 quickdate5.biz
@@ -774,8 +776,8 @@
 0.0.0.0 www.seniordating-uk.xyz
 0.0.0.0 smart4datingworld5.biz
 0.0.0.0 www.smart4datingworld5.biz
-0.0.0.0 smartdating03.biz
-0.0.0.0 www.smartdating03.biz
+0.0.0.0 smartdating18.biz
+0.0.0.0 www.smartdating18.biz
 0.0.0.0 topdate7.biz
 0.0.0.0 www.topdate7.biz
 0.0.0.0 topdatecity4.biz

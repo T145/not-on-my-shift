@@ -5,7 +5,6 @@ domains:
 - castllypay.com
 - clickedgesolutions.com
 - clone.app.home-cost.com
-- comptoncymru.com
 - defencelover.in
 - eurosystemsrl.eu
 - fraternitykerala.org
@@ -25,11 +24,11 @@ domains:
 - nguen.net
 - redlog.cl
 - robbreport.com.my
-- share-bnb.com
 - synoviz.com
 - tacloban.gov.ph
 - thozhilvarthalatest.com
 - trashstation.com
+- twospoonsfleet.co.uk
 - ultimatepreneur.com
 - vladimirherzog.org
 fedex_suffixes:
@@ -70,6 +69,7 @@ ignored_domains:
 - cbd-and-seizures.com
 - celestinfreinet.mx
 - cgassociates.pk
+- comptoncymru.com
 - contornosdesign.pt
 - courseunlock.org
 - covid19.url.edu.gt
@@ -128,6 +128,7 @@ ignored_domains:
 - runyixs.com
 - ryansa.com
 - sekolahalmunasemarang.sch.id
+- share-bnb.com
 - sky-scout.com
 - sm-projekt.si
 - smcsme.com
@@ -145,7 +146,6 @@ ignored_domains:
 - topblackfridaydealz.com
 - tubies.com
 - tuyennvtb.com
-- twospoonsfleet.co.uk
 - update.fbsbx.com
 - vanguardacademy-ng.com
 - veljko.id

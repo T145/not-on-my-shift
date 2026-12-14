@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/T145/not-on-my-shift/
 ! License: https://orca.pet/#license
 ! Expires: 24h
-! Last update: 2026-12-13T03:52:52Z
+! Last update: 2026-12-14T03:12:31Z
 
 ! === PHISING ===
 ! These filters block pages that are not yet blocked by Google Safe Search
@@ -215,7 +215,6 @@
 ||castllypay.com^
 ||clickedgesolutions.com^
 ||clone.app.home-cost.com^
-||comptoncymru.com^
 ||defencelover.in^
 ||eurosystemsrl.eu^
 ||fraternitykerala.org^
@@ -235,11 +234,11 @@
 ||nguen.net^
 ||redlog.cl^
 ||robbreport.com.my^
-||share-bnb.com^
 ||synoviz.com^
 ||tacloban.gov.ph^
 ||thozhilvarthalatest.com^
 ||trashstation.com^
+||twospoonsfleet.co.uk^
 ||ultimatepreneur.com^
 ||vladimirherzog.org^
 
@@ -382,6 +381,7 @@
 ! because the pages are hacked or what, but I really want these gone.
 
 !  - https://bestprizesday2.life/?u=tqck80z&o=zdqr96x&t=DESKuniqANDsearch
+||americanexpress-bonus5508.ink^
 ||americanexpress-bonus5523.ink^
 ||americanexpress-bonus5524.ink^
 ||americanexpress-bonus5538.ink^
@@ -392,7 +392,6 @@
 ||americanexpress-bonus6639.ink^
 ||americanexpress-bonus6647.ink^
 ||americanexpress-bonus6649.ink^
-||americanexpress-bonusnutzen9912.ink^
 ||americanexpress-bonusnutzen9915.ink^
 ||americanexpress-bonusnutzen9923.ink^
 ||americanexpress-bonusnutzen9929.ink^
@@ -400,10 +399,10 @@
 ||americanexpress-bonusnutzen9936.ink^
 ||americanexpress-bonusnutzen9937.ink^
 ||americanexpress-bonusnutzen9943.ink^
-||americanexpress-bonusnutzen9950.ink^
 ||bestlinkdate9.biz^
 ||betting-bonuses-mongolia.com^
 ||bonus-cih.click^
+||bonus138link.cloud^
 ||bonus138on6.xyz^
 ||bonusblas10.site^
 ||bonuses-uk.com^
@@ -415,7 +414,9 @@
 ||candidates-thetalentedgehq.com^
 ||candidates-thetalentedgeteam.com^
 ||casinobonus1.se^
+||casinolevant-bonus2026.icu^
 ||clubdatingxconn6ect.biz^
+||commerzbankbonusprogramms64.ink^
 ||commerzbankbonusprogramms82.ink^
 ||commerzbankbonusprogramms88.ink^
 ||cuidate-skin.com^
@@ -439,7 +440,6 @@
 ||dating-anastasiao.store^
 ||dating18.click^
 ||dating4free.co^
-||dating4us.site^
 ||datingcity3.biz^
 ||datingclub3.biz^
 ||datingiopartnersearch5.biz^
@@ -472,13 +472,14 @@
 ||playdate-now.com^
 ||prize-link.work^
 ||prodating4.biz^
+||proflirtlandiodate6.biz^
 ||pronowdating7.biz^
 ||quickdate5.biz^
 ||quickdatinghu9b.biz^
 ||quickplusmeetxdating6.biz^
 ||seniordating-uk.xyz^
 ||smart4datingworld5.biz^
-||smartdating03.biz^
+||smartdating18.biz^
 ||topdate7.biz^
 ||topdatecity4.biz^
 ||topdateclub1.biz^
