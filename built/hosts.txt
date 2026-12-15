@@ -3,7 +3,7 @@
 # Homepage: https://github.com/T145/not-on-my-shift/
 # License: https://orca.pet/#license
 # Expires: 24h
-# Last update: 2026-12-14T03:12:31Z
+# Last update: 2026-12-15T09:29:12Z
 
 # === PHISING ===
 # These filters block pages that are not yet blocked by Google Safe Search
@@ -289,8 +289,12 @@
 0.0.0.0 clickedgesolutions.com
 0.0.0.0 www.clickedgesolutions.com
 0.0.0.0 clone.app.home-cost.com
+0.0.0.0 comptoncymru.com
+0.0.0.0 www.comptoncymru.com
 0.0.0.0 defencelover.in
 0.0.0.0 www.defencelover.in
+0.0.0.0 dexil.ru
+0.0.0.0 www.dexil.ru
 0.0.0.0 eurosystemsrl.eu
 0.0.0.0 www.eurosystemsrl.eu
 0.0.0.0 fraternitykerala.org
@@ -303,6 +307,8 @@
 0.0.0.0 www.hongqiqujiu.com
 0.0.0.0 imrt.ac.in
 0.0.0.0 www.imrt.ac.in
+0.0.0.0 klinikmetamorf.com
+0.0.0.0 www.klinikmetamorf.com
 0.0.0.0 kmtks.org.tw
 0.0.0.0 www.kmtks.org.tw
 0.0.0.0 loanglide.com
@@ -319,8 +325,6 @@
 0.0.0.0 www.mucc.com.au
 0.0.0.0 nectartrust.org.uk
 0.0.0.0 www.nectartrust.org.uk
-0.0.0.0 nextgearup.com
-0.0.0.0 www.nextgearup.com
 0.0.0.0 nguen.net
 0.0.0.0 www.nguen.net
 0.0.0.0 redlog.cl
@@ -602,6 +606,8 @@
 0.0.0.0 www.americanexpress-bonus6647.ink
 0.0.0.0 americanexpress-bonus6649.ink
 0.0.0.0 www.americanexpress-bonus6649.ink
+0.0.0.0 americanexpress-bonusnutzen9912.ink
+0.0.0.0 www.americanexpress-bonusnutzen9912.ink
 0.0.0.0 americanexpress-bonusnutzen9915.ink
 0.0.0.0 www.americanexpress-bonusnutzen9915.ink
 0.0.0.0 americanexpress-bonusnutzen9923.ink
@@ -616,6 +622,8 @@
 0.0.0.0 www.americanexpress-bonusnutzen9937.ink
 0.0.0.0 americanexpress-bonusnutzen9943.ink
 0.0.0.0 www.americanexpress-bonusnutzen9943.ink
+0.0.0.0 americanexpress-bonusnutzen9950.ink
+0.0.0.0 www.americanexpress-bonusnutzen9950.ink
 0.0.0.0 bestlinkdate9.biz
 0.0.0.0 www.bestlinkdate9.biz
 0.0.0.0 betting-bonuses-mongolia.com
@@ -676,6 +684,8 @@
 0.0.0.0 www.date2keep.com
 0.0.0.0 date4free.cheap
 0.0.0.0 www.date4free.cheap
+0.0.0.0 date4free.lgbt
+0.0.0.0 www.date4free.lgbt
 0.0.0.0 dateing99.com
 0.0.0.0 www.dateing99.com
 0.0.0.0 dateiomat1ch.biz
@@ -716,14 +726,8 @@
 0.0.0.0 www.denemebonusucv-zeus.cfd
 0.0.0.0 denemebonususiteleri2025.org
 0.0.0.0 www.denemebonususiteleri2025.org
-0.0.0.0 denemebonusux-zeus.cfd
-0.0.0.0 www.denemebonusux-zeus.cfd
 0.0.0.0 fasejdaapdates-extrmet.com
 0.0.0.0 www.fasejdaapdates-extrmet.com
-0.0.0.0 gesundheitsdaten360.com
-0.0.0.0 www.gesundheitsdaten360.com
-0.0.0.0 getdatecity9.biz
-0.0.0.0 www.getdatecity9.biz
 0.0.0.0 godateworld4.biz
 0.0.0.0 www.godateworld4.biz
 0.0.0.0 godatingp3ro.biz
@@ -776,6 +780,8 @@
 0.0.0.0 www.seniordating-uk.xyz
 0.0.0.0 smart4datingworld5.biz
 0.0.0.0 www.smart4datingworld5.biz
+0.0.0.0 smartdating03.biz
+0.0.0.0 www.smartdating03.biz
 0.0.0.0 smartdating18.biz
 0.0.0.0 www.smartdating18.biz
 0.0.0.0 topdate7.biz

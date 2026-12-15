@@ -3,7 +3,7 @@
 # Homepage: https://github.com/T145/not-on-my-shift/
 # License: https://orca.pet/#license
 # Expires: 24h
-# Last update: 2026-12-14T03:12:31Z
+# Last update: 2026-12-15T09:29:12Z
 
 # === PHISING ===
 # These filters block pages that are not yet blocked by Google Safe Search
@@ -206,13 +206,16 @@ ailnoir.com
 castllypay.com
 clickedgesolutions.com
 clone.app.home-cost.com
+comptoncymru.com
 defencelover.in
+dexil.ru
 eurosystemsrl.eu
 fraternitykerala.org
 galaxyfunbowl.gr
 guzelbil.com
 hongqiqujiu.com
 imrt.ac.in
+klinikmetamorf.com
 kmtks.org.tw
 loanglide.com
 machupicchutraveling.com
@@ -221,7 +224,6 @@ mistc.es
 mouwz.nl
 mucc.com.au
 nectartrust.org.uk
-nextgearup.com
 nguen.net
 redlog.cl
 robbreport.com.my
@@ -383,6 +385,7 @@ americanexpress-bonus6630.ink
 americanexpress-bonus6639.ink
 americanexpress-bonus6647.ink
 americanexpress-bonus6649.ink
+americanexpress-bonusnutzen9912.ink
 americanexpress-bonusnutzen9915.ink
 americanexpress-bonusnutzen9923.ink
 americanexpress-bonusnutzen9929.ink
@@ -390,6 +393,7 @@ americanexpress-bonusnutzen9933.ink
 americanexpress-bonusnutzen9936.ink
 americanexpress-bonusnutzen9937.ink
 americanexpress-bonusnutzen9943.ink
+americanexpress-bonusnutzen9950.ink
 bestlinkdate9.biz
 betting-bonuses-mongolia.com
 bonus-cih.click
@@ -420,6 +424,7 @@ date-jason.com
 date007.xyz
 date2keep.com
 date4free.cheap
+date4free.lgbt
 dateing99.com
 dateiomat1ch.biz
 datemeetup4.biz
@@ -440,10 +445,7 @@ datingzonegoflirt2.biz
 deneme-bonusu-tr.site
 denemebonusucv-zeus.cfd
 denemebonususiteleri2025.org
-denemebonusux-zeus.cfd
 fasejdaapdates-extrmet.com
-gesundheitsdaten360.com
-getdatecity9.biz
 godateworld4.biz
 godatingp3ro.biz
 hakodate-bpss.net
@@ -470,6 +472,7 @@ quickdatinghu9b.biz
 quickplusmeetxdating6.biz
 seniordating-uk.xyz
 smart4datingworld5.biz
+smartdating03.biz
 smartdating18.biz
 topdate7.biz
 topdatecity4.biz
