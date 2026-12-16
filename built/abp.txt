@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/T145/not-on-my-shift/
 ! License: https://orca.pet/#license
 ! Expires: 24h
-! Last update: 2026-12-15T09:29:12Z
+! Last update: 2026-12-16T05:40:07Z
 
 ! === PHISING ===
 ! These filters block pages that are not yet blocked by Google Safe Search
@@ -217,8 +217,6 @@
 ||clone.app.home-cost.com^
 ||comptoncymru.com^
 ||defencelover.in^
-||dexil.ru^
-||eurosystemsrl.eu^
 ||fraternitykerala.org^
 ||galaxyfunbowl.gr^
 ||guzelbil.com^
@@ -239,7 +237,6 @@
 ||synoviz.com^
 ||tacloban.gov.ph^
 ||thozhilvarthalatest.com^
-||trashstation.com^
 ||twospoonsfleet.co.uk^
 ||ultimatepreneur.com^
 ||vladimirherzog.org^
@@ -393,10 +390,8 @@
 ||americanexpress-bonus6630.ink^
 ||americanexpress-bonus6639.ink^
 ||americanexpress-bonus6647.ink^
-||americanexpress-bonus6649.ink^
 ||americanexpress-bonusnutzen9912.ink^
 ||americanexpress-bonusnutzen9915.ink^
-||americanexpress-bonusnutzen9923.ink^
 ||americanexpress-bonusnutzen9929.ink^
 ||americanexpress-bonusnutzen9933.ink^
 ||americanexpress-bonusnutzen9936.ink^
@@ -420,9 +415,7 @@
 ||casinobonus1.se^
 ||casinolevant-bonus2026.icu^
 ||clubdatingxconn6ect.biz^
-||commerzbankbonusprogramms64.ink^
 ||commerzbankbonusprogramms82.ink^
-||commerzbankbonusprogramms88.ink^
 ||cuidate-skin.com^
 ||date-app.net^
 ||date-free.date^
@@ -438,7 +431,6 @@
 ||dateiomat1ch.biz^
 ||datemeetup4.biz^
 ||daten360grad.tech^
-||datenschutz-check.ch^
 ||datenzentrale24.ch^
 ||dateonelove9.biz^
 ||dating-anastasiao.ru^
@@ -454,10 +446,12 @@
 ||deneme-bonusu-tr.site^
 ||denemebonusucv-zeus.cfd^
 ||denemebonususiteleri2025.org^
+||denemebonusux-zeus.cfd^
 ||fasejdaapdates-extrmet.com^
+||gesundheitsdaten360.com^
+||getdatecity9.biz^
 ||godateworld4.biz^
 ||godatingp3ro.biz^
-||hakodate-bpss.net^
 ||hakodate-juku.com^
 ||hakodate-printing.com^
 ||hakodate-wq.com^
@@ -470,7 +464,6 @@
 ||mydatehub6.biz^
 ||myzonedatingworld1.biz^
 ||no-deposit-bonus-casino-nz.online^
-||partnersearchcitydate8.biz^
 ||playdate-now.com^
 ||prize-link.work^
 ||prodating4.biz^

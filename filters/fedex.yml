@@ -7,8 +7,6 @@ domains:
 - clone.app.home-cost.com
 - comptoncymru.com
 - defencelover.in
-- dexil.ru
-- eurosystemsrl.eu
 - fraternitykerala.org
 - galaxyfunbowl.gr
 - guzelbil.com
@@ -29,7 +27,6 @@ domains:
 - synoviz.com
 - tacloban.gov.ph
 - thozhilvarthalatest.com
-- trashstation.com
 - twospoonsfleet.co.uk
 - ultimatepreneur.com
 - vladimirherzog.org
@@ -75,9 +72,11 @@ ignored_domains:
 - courseunlock.org
 - covid19.url.edu.gt
 - cssincronbucuresti.ro
+- dexil.ru
 - dgeneration.in
 - divam.ir
 - escuelaargentina.cl
+- eurosystemsrl.eu
 - events.playakasha.com
 - fallenjewellery.com
 - feelmore.site
@@ -144,6 +143,7 @@ ignored_domains:
 - thietkelq.com
 - toanthaybac.com
 - topblackfridaydealz.com
+- trashstation.com
 - tubies.com
 - tuyennvtb.com
 - update.fbsbx.com
